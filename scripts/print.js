@@ -168,7 +168,8 @@ function downloadPDF() {
                 margin: [0, 0, 0, fm*1.55]
             },
             {
-                text: getRight('sb','Batch: ') + getRight('ss',', Section: '),
+                text: [getRight('sb','Batch: ') || getRight('in','Intake: '), getRight('ss','Section: ')]
+                    .filter(Boolean).join(', '),
                 margin: [0, 0, 0, fm*1.45]
             },
             {
